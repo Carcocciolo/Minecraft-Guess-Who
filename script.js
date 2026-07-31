@@ -157,11 +157,14 @@ function renderGrid(){
     tag.style.background = catColor(m.cat);
     card.appendChild(tag);
 
+    const imgSlot = document.createElement('div');
+    imgSlot.className = 'img-slot';
     const img = document.createElement('img');
     img.src = m.img;
     img.alt = m.name;
     img.loading = "lazy";
-    card.appendChild(img);
+    imgSlot.appendChild(img);
+    card.appendChild(imgSlot);
 
     const name = document.createElement('div');
     name.className = 'name';
@@ -203,11 +206,14 @@ function buildChooseGrid(){
     tag.className = 'cat-tag';
     tag.style.background = catColor(m.cat);
     card.appendChild(tag);
+    const imgSlot = document.createElement('div');
+    imgSlot.className = 'img-slot';
     const img = document.createElement('img');
     img.src = m.img;
     img.alt = m.name;
     img.loading = "lazy";
-    card.appendChild(img);
+    imgSlot.appendChild(img);
+    card.appendChild(imgSlot);
     const name = document.createElement('div');
     name.className = 'name';
     name.textContent = m.name;
