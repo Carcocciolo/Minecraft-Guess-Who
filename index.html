@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Indovina il Mob</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="eyebrow">UN GIOCO NON UFFICIALE ISPIRATO A MINECRAFT</div>
+  <h1>INDOVINA IL MOB</h1>
+  <p>Dati e immagini caricati in tempo reale dal <b>Minecraft Wiki</b>.
+  Un giocatore sceglie un mob segreto, l'altro fa domande a cui si può rispondere solo con <b>sì</b> o <b>no</b>
+  ed elimina dalla griglia i mob che non corrispondono, fino a scoprire quello giusto.</p>
+</header>
+
+<div class="grass-divider"></div>
+
+<main>
+
+  <section class="panel secret-panel">
+    <div class="secret-slot" id="secretSlot">
+      <span class="qmark" id="secretQmark">?</span>
+      <img id="secretImg" style="display:none;" alt="">
+    </div>
+    <div class="secret-info">
+      <h2>MOB SEGRETO</h2>
+      <div class="secret-name" id="secretName">Nessun mob scelto</div>
+      <div class="btn-row">
+        <button id="btnChoose">Scegli il mio mob</button>
+        <button id="btnRandom" class="secondary">Sorteggia a caso</button>
+        <button id="btnReveal" class="secondary" disabled>Rivela</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="hotbar" id="categoryBar"></div>
+
+  <div class="status-row">
+    <div class="count">Mob rimasti: <b id="countLeft">0</b> / <span id="countTotal">0</span></div>
+    <div class="btn-row">
+      <button id="btnResetGrid" class="secondary">Reset griglia</button>
+    </div>
+  </div>
+
+  <section class="panel">
+    <div class="section-label">GRIGLIA DI GIOCO</div>
+    <div class="grid" id="mobGrid"></div>
+  </section>
+
+</main>
+
+<div class="grass-divider"></div>
+
+<footer>Fatto per una partita "Indovina Chi" fai-da-te — clicca una carta per eliminarla, cliccala di nuovo per riportarla in gioco.</footer>
+
+<div class="overlay" id="chooseOverlay">
+  <div class="modal">
+    <h3>SCEGLI IL TUO MOB SEGRETO</h3>
+    <p>Fai vedere lo schermo solo a te stesso: clicca sul mob che vuoi tenere segreto.</p>
+    <div class="grid" id="chooseGrid"></div>
+    <button class="modal-close secondary" id="btnCloseModal">Annulla</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
