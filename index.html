@@ -2,22 +2,21 @@
 <html lang="it">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Indovina il Mob</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<div class="topbar">
-  <span class="brand">⛏ MOB GUESSER <span>/ fan project</span></span>
-</div>
-
 <header>
-  <div class="eyebrow">Un gioco non ufficiale ispirato a Minecraft</div>
   <h1>INDOVINA<br>IL MOB</h1>
-  <p>Dati e immagini caricati in tempo reale dal <b>Minecraft Wiki</b>.
-  Un giocatore sceglie un mob segreto, l'altro fa domande a cui si può rispondere solo con <b>sì</b> o <b>no</b>
-  ed elimina dalla griglia i mob che non corrispondono, fino a scoprire quello giusto.</p>
+
+  <details class="rules">
+    <summary>Come si gioca</summary>
+    <p>Dati e immagini caricati in tempo reale dal <b>Minecraft Wiki</b>.
+    Un giocatore sceglie un mob segreto, l'altro fa domande a cui si può rispondere solo con
+    <b>sì</b> o <b>no</b> ed elimina dalla griglia i mob che non corrispondono, fino a scoprire quello giusto.</p>
+  </details>
 </header>
 
 <div class="grass-divider"></div>
@@ -34,7 +33,7 @@
       <div class="secret-name" id="secretName">Nessun mob scelto</div>
       <div class="btn-row">
         <button id="btnChoose">Scegli il mio mob</button>
-        <button id="btnRandom" class="secondary">Sorteggia a caso</button>
+        <button id="btnRandom" class="secondary">Sorteggia</button>
         <button id="btnReveal" class="secondary" disabled>Rivela</button>
       </div>
     </div>
@@ -44,9 +43,7 @@
 
   <div class="status-row">
     <div class="count">Mob rimasti: <b id="countLeft">0</b> / <span id="countTotal">0</span></div>
-    <div class="btn-row">
-      <button id="btnResetGrid" class="secondary">Reset griglia</button>
-    </div>
+    <button id="btnResetGrid" class="secondary">Reset griglia</button>
   </div>
 
   <div class="section-title">GRIGLIA DI GIOCO</div>
@@ -58,12 +55,12 @@
 
 <div class="grass-divider"></div>
 
-<footer>Fatto per una partita "Indovina Chi" fai-da-te — clicca una carta per eliminarla, cliccala di nuovo per riportarla in gioco.</footer>
+<footer>Clicca una carta per eliminarla, cliccala di nuovo per riportarla in gioco.</footer>
 
 <div class="overlay" id="chooseOverlay">
   <div class="modal">
     <h3>SCEGLI IL TUO MOB SEGRETO</h3>
-    <p>Fai vedere lo schermo solo a te stesso: clicca sul mob che vuoi tenere segreto.</p>
+    <p>Fai vedere lo schermo solo a te stesso: tocca il mob che vuoi tenere segreto.</p>
     <div class="grid" id="chooseGrid"></div>
     <button class="modal-close secondary" id="btnCloseModal">Annulla</button>
   </div>
